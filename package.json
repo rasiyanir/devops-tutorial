@@ -4,8 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "run": "node index.js",
-    "test": "node test.js"
+    "dev": "node --watch src/index.js"
   },
   "repository": {
     "type": "git",
@@ -14,9 +13,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/rasiyanir/devops-tutorial/issues"
   },
-  "homepage": "https://github.com/rasiyanir/devops-tutorial#readme"
+  "homepage": "https://github.com/rasiyanir/devops-tutorial#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
 }
